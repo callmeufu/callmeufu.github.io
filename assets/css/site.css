@@ -100,7 +100,7 @@ a:hover { color: var(--accent); text-decoration: underline; text-underline-offse
 }
 
 /* About */
-.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 56px; align-items: start; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 48px; align-items: start; max-width: 1100px; }
 .about-grid > div > p:last-child { margin-bottom: 0; }
 /* Headshot with a purple block offset behind it */
 .headshot {
