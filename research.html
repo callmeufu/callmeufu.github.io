@@ -1,663 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Research | Ufuoma</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon-32x32.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: DevFolio
-  * Updated: May 30 2023 with Bootstrap v5.3.0
-  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Ufuoma Ovienmhada</title>
+  <meta name="description" content="Ufuoma Ovienmhada, geographer and engineer at the University of Arizona. Director of Grassroots Geospatial.">
+  <link rel="icon" href="assets/img/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top">
-    <div class="container d-flex align-items-center justify-content-between">
-
-      <h1 class="logo"><a href="index.html">Ufuoma (oo-fwo-ma)</a></h1>
-      <!-- Uncomment below if you prefer to use an image logo -->
-      <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
-
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link scrollto" href="./index.html#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="./index.html#about">About</a></li>
-          <li class="dropdown" ><a href="./research.html"><span>Research</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              <li><a href="./research.html#work">Projects</a></li>
-              <li><a href="./research.html#blog">Publications</a></li>
-            </ul>
-          </li>
-          <li><a class="" href="./teaching.html#blog">Teaching</a></li>
-          <li><a class="" href="./service.html#blog">Service</a></li>
-          <li><a class="" href="./press.html#blog">Press</a></li>
-          <li><a class="" href="./art.html#work">Art</a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
-
+  <aside class="sidebar">
+    <a class="name" href="index.html">Ufuoma Ovienmhada</a>
+    <p class="title">School of Geography,<br>Development &amp; Environment<br>University of Arizona</p>
+    <ul class="nav">
+      <li><a href="index.html">about</a></li>
+      <li><a href="research.html" aria-current="page">research</a></li>
+      <li><a href="publications.html">publications</a></li>
+      <li><a href="teaching.html">teaching</a></li>
+      <li><a href="service.html">service</a></li>
+      <li><a href="press.html">press</a></li>
+      <li><a href="assets/CV_Ovienmhada_041625.pdf">cv</a></li>
+    </ul>
+    <div class="contact">
+      email: <a href="mailto:ufuoma@arizona.edu">ufuoma@arizona.edu</a><br>
+      lab: <a href="research.html">Grassroots Geospatial</a>
     </div>
-  </header><!-- End Header -->
-
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <!-- <section id="about" class="about-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-5">
-                      <div class="about-img">
-                        <img src="assets/img/testimonial-2.jpg" class="img-fluid rounded b-shadow-a" alt="">
-                      </div>
-                    </div>
-                    <div class="col-sm-6 col-md-7">
-                      <div class="about-info">
-                        <p><span class="title-s">Name: </span> <span>Morgan Freeman</span></p>
-                        <p><span class="title-s">Profile: </span> <span>full stack developer</span></p>
-                        <p><span class="title-s">Email: </span> <span>contact@example.com</span></p>
-                        <p><span class="title-s">Phone: </span> <span>(617) 557-0089</span></p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <p class="title-s">Skill</p>
-                    <span>HTML</span> <span class="pull-right">85%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>CSS3</span> <span class="pull-right">75%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>PHP</span> <span class="pull-right">50%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>JAVASCRIPT</span> <span class="pull-right">90%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="about-me pt-4 pt-md-0">
-                    <div class="title-box-2">
-                      <h5 class="title-left">
-                        About me
-                      </h5>
-                    </div>
-                    <p class="lead">
-                      Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Curabitur arcu erat, accumsan id
-                      imperdiet et, porttitor
-                      at sem. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Nulla
-                      porttitor accumsan tincidunt.
-                    </p>
-                    <p class="lead">
-                      Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor eget felis
-                      porttitor volutpat. Vestibulum
-                      ac diam sit amet quam vehicula elementum sed sit amet dui. porttitor at sem.
-                    </p>
-                    <p class="lead">
-                      Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in, elementum id enim.
-                      Nulla porttitor accumsan
-                      tincidunt. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section> --><!-- End About Section -->
-
-    <!-- ======= Services Section ======= -->
-    <!-- End Services Section -->
-
-    <!-- ======= Counter Section ======= -->
-    <div class="section-counter paralax-mf bg-image" style="background-image: url(assets/img/cancer_alley.png)">
-      <div class="overlay-mf"></div>
-      <!-- <div class="container position-relative">
-        <div class="row">
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-check"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="450" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">WORKS COMPLETED</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-journal-richtext"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="25" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">YEARS OF EXPERIENCE</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-people"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="550" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">TOTAL CLIENTS</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-award"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="48" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">AWARD WON</span>
-              </div>
-            </div>
-          </div>
-        </div> -->
-      </div>
-    </div><!-- End Counter Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <!--<section id="work" class="portfolio-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="title-box text-center">
-              <h3 class="title-a">
-                Projects
-              </h3>
-              <p class="subtitle-a">
-                Below are highlights of a few projects I have worked on over the years.
-              </p>
-              <div class="line-mf"></div>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/lst_example_circle2.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/lst_example_circle2.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Remote Sensing of Heat in Prison Landscapes</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Remote Sensing, GIS</span> / <span class="w-date">Ongoing</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_heat.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/pm25_map.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/pm25_map.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Remote Sensing of PM 2.5 burden in Prison Landscapes</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">GIS</span> / <span class="w-date">Ongoing</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_pm25.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/hurricane_ian_graphic.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/hurricane_ian_graphic.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Geospatial data for hurricane disaster response in carceral landscapes</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">GIS</span> / <span class="w-date">Sept 2022</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_hurricane.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/benin_landcover_2022.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/benin_landcover_2022.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Multi-Method Detection of Invasive Water Hyacinth</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Remote Sensing, Hardware</span> / <span class="w-date">Ongoing</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_hyacinth.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/website_screenshot.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/website_screenshot.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Personal Portfolio Website</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Web Design</span> / <span class="w-date">Aug 2023</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_website.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/methane_map_china.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/methane_map_china.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Improving methane budget characterization using ammonia observations</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Remote Sensing, GIS</span> / <span class="w-date">Spring 2021</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <a href="portfolio-details_methane.html"> <span class="bi bi-plus-circle"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section><!-- End Portfolio Section -->-->
-
-    <!-- ======= Testimonials Section ======= -->
-    <!-- End Testimonials Section -->
-
-    <div class="section-counter paralax-mf bg-image" style="background-image: url(assets/img/cancer_alley.png)">
-      <div class="overlay-mf"></div>
+    <div class="icons">
+      <a href="https://www.linkedin.com/in/ufuoma-ovienmhada-806b7a119/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.83v1.54h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4z"/></svg></a>
+      <a href="https://twitter.com/ItsUfuoma" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.17h1.7L7.4 4.73H5.58z"/></svg></a>
+      <a href="https://scholar.google.com/citations?user=H08I3KMAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 9.2l4 2.6V12a7 7 0 1 0 14 0v-.2l4-2.6zm0 15.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg></a>
+      <a href="mailto:ufuoma@arizona.edu" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.2zM5.6 7 12 11.2 18.4 7z"/></svg></a>
     </div>
+  </aside>
+  <main class="main">
+    <p class="lead">At <mark>Grassroots Geospatial</mark>, we use satellite data and community partnership to study how environmental burdens fall on people the map usually leaves out.</p>
 
-    <!-- ======= Blog Section ======= -->
-    <section id="blog" class="blog-mf sect-pt4 route">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="title-box text-center">
-              <h3 class="title-a">
-                Publications
-              </h3>
-              <!-- <p class="subtitle-a">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-              </p> -->
-              <div class="line-mf"></div>
-            </div>
-          </div>
-        </div>
+    <p>Our work brings together remote sensing, spatial analysis and co-design with organizers. We measure environmental hazards, such as extreme heat and fine particulate air pollution, in places that are rarely studied, including prisons and the communities around them. We also ask who gets to make maps, whose knowledge they carry, and how geospatial tools can serve grassroots movements for environmental justice and abolition.</p>
+    <p>Research in the lab spans two themes: <a href="#geohealth">geohealth</a> and <a href="#critical-geography">critical geography</a>. Find a full list of research products on the <a href="publications.html">publications</a> page.</p>
 
-        <a href="assets/CV_Ovienmhada_041625.pdf">
-          <div class="col-md-12 text-center">
-            <button type="" class="button button-a button-big button-rouded">Download CV</button>
-          </div>
-        </a>
-
-<!--         <div class="col-md-12 text-center">
-            <button type="" class="button button-a button-big button-rouded">Download CV</button>
-        </div> -->
-
-        <div class="publications">
-          <div class = "lead pub_section">
-          <h3>Peer-Reviewed Articles</h3>
-            <p style="font-size:1.1rem;"> Baltezar, P., <b>Ovienmhada, U.</b>, Lagomasino, D., Fatoyinbo, L., Lombardo, S., Djihouessi, B., Félicien, D., Tomavo, G., Wood, D. (2025). <a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5216741">"Long-term Monitoring of Water Hyacinth in Lake Nokoué, Benin, West Africa"</a>. Remote Sensing Applications: Society and Environment. </p>
-          
-            <p style="font-size:1.1rem;"> <b>Ovienmhada, U.</b>, Hines, M., Krisch, M., Diongue, A., Minchew, B., Wood, D. (2024). <a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024GH001108">"Spatiotemporal facility‐level patterns of summer heat exposure, vulnerability, and risk in United States prison landscapes"</a>. GeoHealth.</p>
-
-            <p style="font-size:1.1rem;"> <b>Ovienmhada, U*</b>, Sayyed, T.K.*, Kashani, M*, Vohra, K., Kerr, G.H., O’Donnell, C., Harris, M., Gladson, L., Titus, A., Adamo, S., Fong, K., Gargulinski, E.M., Soja, A.J., Anenberg, S., and Kuwayama, Y. (2024). <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad1fa4">"Satellite Data for Environmental Justice: a scoping review of the literature in the United States" </a>. Environmental Research Letters. (* indicates co-first authorship)</p>
-            
-            <p style="font-size:1.1rem;"> Bennett, M., Gleason, C.J., Alvarez León, L.F., Friedrich, H. , Mathews, A., <b>Ovenmhada, U.</b>, Tellman, B. (2024). <a href="https://www.sciencedirect.com/science/article/pii/S2950138523000037">"Bringing satellites down to Earth: Six steps to more ethical remote sensing"</a>. Global Environmental Change Advances.</p>
-
-            <p style="font-size:1.1rem;"> Carter, T. S., Kerr, G. H., Amini, H., Martin, R. V., <b>Ovienmhada, U.</b>, Schwartz, J., van Donkelaar, A., & Anenberg, S. C. (2023) <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad0066/meta">"PM2.5 data inputs alter identification of disadvantaged communities"</a>. Environmental Research Letters.</p>
-
-            <p style="font-size:1.1rem;"><b>Ovienmhada, U.</b>, Diongue, A., Pellow, D., Wood, D. (2023). <a href="https://www.liebertpub.com/doi/full/10.1089/env.2023.0019">"Satellite Data for Environmental Justice: Perspectives from Anti-prison Activists on the uses of Geospatial Data"</a>. Environmental Justice. </p> 
-
-            <p style="font-size:1.1rem;">Carrera, D., <b>Ovienmhada, U.</b>, Hussein, S., Soden, R. (2023). <a href="https://dl.acm.org/doi/abs/10.1145/3610214?casa_token=OkoSyW9etk0AAAAA:2EiIU8XJcBRsAaL3N1Rym0s-WfJ-J7XZiSJHBBJYQ_ZMDUkYcO5NzokXC0OFJLgrniya9H6WvdpZ">"The Unseen Landscape of Abolitionism: Examining the role of digital maps in grassroots organizing"</a>. In CSCW ’23: ACM CSCW Conference on Computer Supported Cooperative Work, October 14-18, 2023, Minneapolis, Minnesota. New York, NY, USA.
-            </p>
-            
-            <p style="font-size:1.1rem;"><b>Ovienmhada, U.</b>, Mouftaou, F., Wood, D (2021). <a href="https://doi.org/10.3389/fclim.2021.717418">“Inclusive Design of Earth Observation Decision Support Systems: A case study of Lake Nokoue”</a>. Frontiers in Climate. 
-            </p>
-          </div>
-
-          <div class = " lead pub_section">
-          <h3>Articles - Under Review</h3>
-            <p style="font-size:1.1rem;"> <b>Ovienmhada, U.</b>, West, A., Wood, D. (2025). "Spatial Pattern of PM2.5 Air Pollution in U.S. Prisons from 1998 - 2022". In Prep.</p>
-          </div>
-
-          <div class = " lead pub_section">
-          <h3>Articles - In Prep</h3>
-            
-            </div>
-
-        </div>
-
-        <!-- <div class="row">
-          <div class="col-md-4">
-            <div class="card card-blog">
-              <div class="card-img">
-                <a href="blog-single.html"><img src="assets/img/post-1.jpg" alt="" class="img-fluid"></a>
-              </div>
-              <div class="card-body">
-                <div class="card-category-box">
-                  <div class="card-category">
-                    <h6 class="category">Travel</h6>
-                  </div>
-                </div>
-                <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-                <p class="card-description">
-                  Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                  a pellentesque nec,
-                  egestas non nisi.
-                </p>
-              </div>
-              <div class="card-footer">
-                <div class="post-author">
-                  <a href="#">
-                    <img src="assets/img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                    <span class="author">Morgan Freeman</span>
-                  </a>
-                </div>
-                <div class="post-date">
-                  <span class="bi bi-clock"></span> 10 min
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card card-blog">
-              <div class="card-img">
-                <a href="blog-single.html"><img src="assets/img/post-2.jpg" alt="" class="img-fluid"></a>
-              </div>
-              <div class="card-body">
-                <div class="card-category-box">
-                  <div class="card-category">
-                    <h6 class="category">Web Design</h6>
-                  </div>
-                </div>
-                <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-                <p class="card-description">
-                  Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                  a pellentesque nec,
-                  egestas non nisi.
-                </p>
-              </div>
-              <div class="card-footer">
-                <div class="post-author">
-                  <a href="#">
-                    <img src="assets/img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                    <span class="author">Morgan Freeman</span>
-                  </a>
-                </div>
-                <div class="post-date">
-                  <span class="bi bi-clock"></span> 10 min
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card card-blog">
-              <div class="card-img">
-                <a href="blog-single.html"><img src="assets/img/post-3.jpg" alt="" class="img-fluid"></a>
-              </div>
-              <div class="card-body">
-                <div class="card-category-box">
-                  <div class="card-category">
-                    <h6 class="category">Web Design</h6>
-                  </div>
-                </div>
-                <h3 class="card-title"><a href="blog-single.html">See more ideas about Travel</a></h3>
-                <p class="card-description">
-                  Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis
-                  a pellentesque nec,
-                  egestas non nisi.
-                </p>
-              </div>
-              <div class="card-footer">
-                <div class="post-author">
-                  <a href="#">
-                    <img src="assets/img/testimonial-2.jpg" alt="" class="avatar rounded-circle">
-                    <span class="author">Morgan Freeman</span>
-                  </a>
-                </div>
-                <div class="post-date">
-                  <span class="bi bi-clock"></span> 10 min
-                </div>
-              </div>
-            </div>
-          </div>
-        </div> -->
-      </div>
-    </section><!-- End Blog Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <!-- <section id="contact" class="paralax-mf footer-paralax bg-image sect-mt4 route" style="background-image: url(assets/img/overlay-bg.jpg)">
-      <div class="overlay-mf"></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="contact-mf">
-              <div id="contact" class="box-shadow-full">
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="title-box-2">
-                      <h5 class="title-left">
-                        Send Message Us
-                      </h5>
-                    </div>
-                    <div>
-                      <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-                        <div class="row">
-                          <div class="col-md-12 mb-3">
-                            <div class="form-group">
-                              <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                            </div>
-                          </div>
-                          <div class="col-md-12 mb-3">
-                            <div class="form-group">
-                              <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
-                            </div>
-                          </div>
-                          <div class="col-md-12 mb-3">
-                            <div class="form-group">
-                              <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-                            </div>
-                          </div>
-                          <div class="col-md-12">
-                            <div class="form-group">
-                              <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-                            </div>
-                          </div>
-                          <div class="col-md-12 text-center my-3">
-                            <div class="loading">Loading</div>
-                            <div class="error-message"></div>
-                            <div class="sent-message">Your message has been sent. Thank you!</div>
-                          </div>
-                          <div class="col-md-12 text-center">
-                            <button type="submit" class="button button-a button-big button-rouded">Send Message</button>
-                          </div>
-                        </div>
-                      </form>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="title-box-2 pt-4 pt-md-0">
-                      <h5 class="title-left">
-                        Get in Touch
-                      </h5>
-                    </div>
-                    <div class="more-info">
-                      <p class="lead">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis dolorum dolorem soluta quidem
-                        expedita aperiam aliquid at.
-                        Totam magni ipsum suscipit amet? Autem nemo esse laboriosam ratione nobis
-                        mollitia inventore?
-                      </p>
-                      <ul class="list-ico">
-                        <li><span class="bi bi-geo-alt"></span> 329 WASHINGTON ST BOSTON, MA 02108</li>
-                        <li><span class="bi bi-phone"></span> (617) 557-0089</li>
-                        <li><span class="bi bi-envelope"></span> contact@example.com</li>
-                      </ul>
-                    </div>
-                    <div class="socials">
-                      <ul>
-                        <li><a href=""><span class="ico-circle"><i class="bi bi-facebook"></i></span></a></li>
-                        <li><a href=""><span class="ico-circle"><i class="bi bi-instagram"></i></span></a></li>
-                        <li><a href=""><span class="ico-circle"><i class="bi bi-twitter"></i></span></a></li>
-                        <li><a href=""><span class="ico-circle"><i class="bi bi-linkedin"></i></span></a></li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section> --><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div id = "icons_ufu" class="socials">
-                      <ul>
-                        <li><a href="https://twitter.com/ItsUfuoma"><span class="ico-circle"><i class="bi bi-twitter"></i></span></a></li>
-                        <li><a href="mailto: ufuoma@arizona.edu"><span class="ico-circle"><i class="bi bi-envelope"></i></span></a></li>
-                        <li><a href="https://www.linkedin.com/in/ufuoma-ovienmhada-806b7a119/"><span class="ico-circle"><i class="bi bi-linkedin"></i></span></a></li>
-                      </ul>
-          </div>
-          <div class="copyright-box">
-            <p class="copyright">&copy; Ufuoma Ovienmhada 2023</p>
-            <div class="credits">
-              <!--
-              All the links in the footer should remain intact.
-              You can delete the links only if you purchased the pro version.
-              Licensing information: https://bootstrapmade.com/license/
-              Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=DevFolio
-            -->
-              Template designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="bubbles" role="tablist" aria-label="Research themes">
+      <button class="bubble" id="tab-geohealth" role="tab" aria-selected="false" aria-controls="geohealth" data-theme="geohealth">Geohealth</button>
+      <button class="bubble" id="tab-critical" role="tab" aria-selected="false" aria-controls="critical-geography" data-theme="critical-geography">Critical<br>Geography</button>
     </div>
-  </footer><!-- End  Footer -->
+    <p class="hint">Hover over or select a theme to read more.</p>
 
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <section class="theme" id="geohealth" role="tabpanel" aria-labelledby="tab-geohealth">
+      <h3>Geohealth</h3>
+      <p>We use Earth observation data to measure environmental exposures that shape health, and to show where they are unequally distributed. Much of this work focuses on carceral landscapes, where people cannot leave a hazardous environment and where official data are thin.</p>
+      <ul>
+        <li>Summer heat exposure, vulnerability and risk at U.S. prison facilities (<a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024GH001108"><i>GeoHealth</i>, 2024</a>)</li>
+        <li>Fine particulate (PM2.5) air pollution in U.S. prisons, 1998&ndash;2022 (in review)</li>
+        <li>How PM2.5 data choices change which communities are labeled disadvantaged (<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad0066/meta"><i>ERL</i>, 2023</a>)</li>
+        <li>Long-term monitoring of invasive water hyacinth on Lake Nokou&eacute;, Benin (<a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5216741">2025</a>)</li>
+      </ul>
+      <a class="project" href="https://toxicprisons.com/">
+        <img src="assets/img/toxic-prisons.jpg" alt="Screenshot of the Toxic Prisons mapping project website" width="1200" height="673" loading="lazy">
+        <span>Toxic Prisons mapping project &rarr;</span>
+      </a>
+    </section>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+    <section class="theme" id="critical-geography" role="tabpanel" aria-labelledby="tab-critical">
+      <h3>Critical Geography</h3>
+      <p>We study remote sensing and mapping as social practices. Working with anti-prison and environmental justice organizers, we ask how geospatial data can support their goals, what it leaves out, and how to design tools that answer to the communities they describe.</p>
+      <ul>
+        <li>Perspectives from anti-prison activists on the uses of geospatial data (<a href="https://www.liebertpub.com/doi/full/10.1089/env.2023.0019"><i>Environmental Justice</i>, 2023</a>)</li>
+        <li>The role of digital maps in abolitionist grassroots organizing (<a href="https://dl.acm.org/doi/abs/10.1145/3610214">CSCW, 2023</a>)</li>
+        <li>Six steps to more ethical remote sensing (<a href="https://www.sciencedirect.com/science/article/pii/S2950138523000037"><i>GEC Advances</i>, 2024</a>)</li>
+        <li>A scoping review of satellite data for environmental justice in the U.S. (<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad1fa4"><i>ERL</i>, 2024</a>)</li>
+        <li>Inclusive design of Earth observation decision support systems (<a href="https://doi.org/10.3389/fclim.2021.717418"><i>Frontiers in Climate</i>, 2021</a>)</li>
+      </ul>
+    </section>
+    <script src="assets/js/research.js"></script>
+    <p class="footer">&copy; 2026 Ufuoma Ovienmhada</p>
+  </main>
 </body>
-
 </html>
