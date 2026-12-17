@@ -126,12 +126,13 @@ a:hover { color: var(--accent); text-decoration: underline; text-underline-offse
   width: 260px; height: 260px; border-radius: 50%;
   border: 2px solid var(--accent); background: var(--accent-soft); color: var(--ink);
   font-family: var(--serif); font-size: 26px; font-weight: 400; line-height: 1.2; cursor: pointer;
-  transition: background .25s, color .25s, transform .25s;
+  transition: background .15s, color .15s;
 }
-.bubble:hover, .bubble.is-active { background: var(--accent); color: #fff; transform: scale(1.03); }
+.bubble:hover { background: var(--highlight); }
+.bubble.is-active, .bubble.is-active:hover { background: var(--accent); color: #fff; }
 .bubble:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 .hint { color: var(--muted); font-size: 15px; }
-@media (prefers-reduced-motion: reduce) { .bubble { transition: none; } .bubble:hover, .bubble.is-active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .bubble { transition: none; } }
 .theme { max-width: 860px; margin-top: 36px; padding: 4px 0 0 24px; border-left: 3px solid var(--accent); }
 .theme h3 { font-family: var(--serif); color: var(--ink); font-size: 24px; font-weight: 500; margin: 0 0 12px; }
 .theme ul { margin: 0; padding-left: 1.1em; }
