@@ -11,6 +11,32 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
+  <style>
+    /* Research figure: three linked bubbles */
+    .tri { position: relative; max-width: 760px; margin: 40px 0 48px; container-type: inline-size; }
+    .tri svg { display: block; width: 100%; height: auto; }
+    .tri .bubble { position: absolute; width: 31%; height: auto; aspect-ratio: 1; padding: 0 3%; transform: translate(-50%, -50%); font-size: 25px; line-height: 1.15; }
+    .tri .bubble small { display: block; margin-top: 8px; font: 500 14px/1.35 "Figtree", sans-serif; text-wrap: balance; }
+    .tri .at-top { left: 50%; top: 17.78%; }
+    .tri .at-left { left: 16%; top: 81.11%; }
+    .tri .at-right { left: 84%; top: 81.11%; }
+    .tri .center { position: absolute; left: 50%; top: 62%; width: 31%; transform: translate(-50%, -50%); text-align: center; font-family: var(--serif); color: var(--ink); font-size: 24px; line-height: 1.2; }
+    .tri .arrow-text { position: absolute; font-size: 15px; line-height: 1.35; color: #6b6b6b; text-wrap: balance; }
+    .tri .text-left { right: 71%; top: 45%; width: 21%; text-align: right; }
+    .tri .text-right { left: 71%; top: 45%; width: 21%; }
+    .tri .text-bottom { left: 50%; top: 85%; width: 29%; transform: translateX(-50%); text-align: center; }
+    .tri .link { stroke: #a9a9a9; stroke-width: .45; marker-start: url(#ah); marker-end: url(#ah); }
+    /* The two arrows touching the selected bubble turn purple */
+    .tri:has(#tab-geohealth.is-active) .to-geohealth, .tri:has(#tab-critical.is-active) .to-critical, .tri:has(#tab-pgis.is-active) .to-pgis { color: var(--accent); font-weight: 600; stroke: var(--accent); stroke-width: .65; marker-start: url(#ah-on); marker-end: url(#ah-on); }
+    .theme .connects { margin-top: 18px; }
+    .theme .connects b { color: var(--ink); font-weight: 600; }
+    /* Small screens: names only, no questions or arrow text */
+    @container (max-width: 640px) {
+      .tri .bubble { padding: 0; font-size: clamp(12.5px, 4.2cqw, 25px); }
+      .tri .bubble small, .tri .arrow-text { display: none; }
+      .tri .center { font-size: clamp(12.5px, 3.9cqw, 24px); }
+    }
+  </style>
 </head>
 <body>
   <aside class="sidebar">
@@ -37,48 +63,95 @@
     </div>
   </aside>
   <main class="main">
-    <p class="lead">I am the founding director of the <mark>Grassroots Geospatial</mark> Research Group, where we use satellite remote sensing, data science, and community engagement to support grassroots social movements.</p>
+    <p class="lead">I am the founding director of the <mark>Grassroots Geospatial</mark> Research Group, where we advance critical data studies, geohealth, and participatory GIS towards environmental justice and climate adaptation.</p>
 
-    <p>Our work always begins with elucidating the perspectives of local communities, "the grassroots", who understand their needs and potential solutions the best. We focus on traditional environmental exposures including extreme heat, air pollution, and disasters. However, our interest in climate and environmental harm is broad and 
-      also includes interconnected issues of social injustice. We value mixed methods work that makes visibile people and processes that are often unseen and underresearched. We also have a deep interest in refining the <em>praxis</em> of justice oriented data science and co-production 
-      asking questions like: What does geospatial data science miss? and How can geospatial tools serve grassroots social movements?</p>
+    <p>Our work always begins with elucidating the perspectives of local communities, "the grassroots", who understand their needs and potential solutions the best. The primary application area for our three research thrusts are traditional environmental exposures including extreme heat, air pollution, and disasters. However, our interest in climate and environmental harm is broad and 
+      also includes intersecting issues of social injustice. We value mixed methods work (including but not limited to satellite remote sensing, qualitative thematic analysis, environmental epidemiology, participatory action research & more!) that makes visible people and processes that are often unseen and underresearched. Ultimately, as a lab, in one way or another, we are usually
+      asking how geospatial data and tools can better serve <em>the grassroots</em></p>
     
-    <p>Research in the lab spans two themes: <a href="#geohealth">geohealth</a> and <a href="#critical-geography">critical geography</a>. Find a full list of research publications <a href="https://scholar.google.com/citations?user=H08I3KMAAAAJ&hl=en">here</a>.</p>
-    <p>Click on a theme to read more.</p> 
-    
-    <div class="bubbles" role="tablist" aria-label="Research themes">
-      <button class="bubble" id="tab-geohealth" role="tab" aria-selected="false" aria-controls="geohealth" data-theme="geohealth">Geohealth</button>
-      <button class="bubble" id="tab-critical" role="tab" aria-selected="false" aria-controls="critical-geography" data-theme="critical-geography">Critical<br>Geography</button>
+    <p>Research in the lab brings together three areas: <a href="#geohealth">geohealth</a>, <a href="#critical-data-studies">critical data studies</a>, and <a href="#participatory-gis">participatory GIS</a>, in service of environmental justice and climate adaptation. Find a full list of research publications <a href="https://scholar.google.com/citations?user=H08I3KMAAAAJ&hl=en">here</a>.</p>
+    <p>Click on a theme to read more.</p>
+
+    <!-- ===== RESEARCH FIGURE: edit the words below. <br> starts a new line. ===== -->
+    <div class="tri" role="tablist" aria-label="Research themes">
+
+      <!-- BUBBLE TEXT: the name, then the small question inside <small> -->
+      <button class="bubble at-top" id="tab-geohealth" role="tab" aria-selected="false" aria-controls="geohealth" data-theme="geohealth">
+        Geohealth
+        <small>Who is exposed, where, and with what risks?</small>
+      </button>
+      <button class="bubble at-left" id="tab-critical" role="tab" aria-selected="false" aria-controls="critical-data-studies" data-theme="critical-data-studies">
+        Critical<br>Data<br>Studies
+        <small>What do normative data practices miss?</small>
+      </button>
+      <button class="bubble at-right" id="tab-pgis" role="tab" aria-selected="false" aria-controls="participatory-gis" data-theme="participatory-gis">
+        Participatory<br>GIS
+        <small>How do we deliver interactive tools that actually support resilience?</small>
+      </button>
+
+      <!-- ARROW TEXT; Uncomment span class to add back -->
+      <!-- Geohealth and Critical Data Studies -->
+      <!-- <span class="arrow-text text-left to-geohealth to-critical">What counts as evidence</span> -->
+      <!-- Geohealth and Participatory GIS -->
+      <!-- <span class="arrow-text text-right to-geohealth to-pgis">What gets measured, and for whom</span> -->
+      <!-- Critical Data Studies and Participatory GIS -->
+      <!-- <span class="arrow-text text-bottom to-critical to-pgis">Who makes and controls the map</span> -->
+
+      <!-- CENTER TEXT -->
+      <div class="center">Environmental<br>justice<br>&amp; climate<br>adaptation</div>
+
+      <!-- The arrows themselves: no need to edit -->
+      <svg viewBox="0 0 100 90" aria-hidden="true">
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="2.6" markerHeight="2.6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a9a9a9"/></marker>
+          <marker id="ah-on" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a4c9c"/></marker>
+        </defs>
+        <line class="link to-geohealth to-critical" x1="40.47" y1="31.97" x2="25.53" y2="57.03"/>
+        <line class="link to-geohealth to-pgis" x1="59.53" y1="31.97" x2="74.47" y2="57.03"/>
+        <line class="link to-critical to-pgis" x1="34.60" y1="73.00" x2="65.40" y2="73.00"/>
+      </svg>
     </div>
-    
+    <!-- ===== END OF RESEARCH FIGURE ===== -->
+
+    <!-- DESCRIPTIONS: what opens when a bubble is clicked -->
     <section class="theme" id="geohealth" role="tabpanel" aria-labelledby="tab-geohealth">
       <h3>Geohealth</h3>
-      <p>We use Earth observation data to measure environmental and climate exposures that shape adverse health risks, and to show where they are unequally distributed. Much of this work focuses on carceral landscapes where work on climate resilience is particularly nascent. Examples:</p>
+      <p>We use Earth observation data to measure environmental and climate exposures that shape adverse health risks, and to show where they are unequally distributed. Much of this work focuses on carceral landscapes where work on climate risk is particularly nascent. Examples:</p>
       <ul>
         <li>Temperature-related mortality and provision of AC in U.S. prisons, <em>in review</em> </li>
         <li>Fine particulate (PM2.5) air pollution in U.S. prisons, 1998&ndash;2022 (<a href="https://pubs.acs.org/esthag/article-abstract/60/6/4931/5083837/Spatial-Pattern-of-Outdoor-PM2-5-Air-Pollution-in?redirectedFrom=fulltext"><i>ES&T</i>, 2026</a>)</li>
         <li>A scoping review of satellite data for environmental justice in the U.S. (<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad1fa4"><i>ERL</i>, 2024</a>)</li>
         <li>Summer heat exposure, vulnerability and risk at U.S. prison facilities (<a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024GH001108"><i>GeoHealth</i>, 2024</a>)</li>
-        <!-- <li>How PM2.5 data choices change which communities are labeled 'disadvantaged' (<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad0066/meta"><i>ERL</i>, 2023</a>)</li> -->
         <!-- <li>Long-term monitoring of invasive water hyacinth on Lake Nokou&eacute;, Benin (<a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5216741">2025</a>)</li> -->
+      </ul>
+      <p class="connects"><b>Critical data studies</b> informs measurement practice and science communication. Through <b>Participatory GIS,</b> community knowledge informs which exposures we measure.</p>
+    </section>
+
+    <section class="theme" id="critical-data-studies" role="tabpanel" aria-labelledby="tab-critical">
+      <h3>Critical Data Studies</h3>
+      <p>We ask who produces geospatial data, what it leaves out, and how those choices shape what and whose harm gets counted. We also have a deep interest in refining the <em>praxis</em> of justice oriented data science and co-production</p>
+      <ul>
+        <li>Six steps to more ethical remote sensing (<a href="https://www.sciencedirect.com/science/article/pii/S2950138523000037"><i>GEC Advances</i>, 2024</a>)</li>
+        <li>How PM2.5 data choices change which communities are labeled 'disadvantaged' (<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ad0066/meta"><i>ERL</i>, 2023</a>)</li>
+        <li>Perspectives from anti-prison activists on the uses of geospatial data for climate justice (<a href="https://www.liebertpub.com/doi/full/10.1089/env.2023.0019"><i>Environmental Justice</i>, 2023</a>)</li>
+        <!-- <li>The role of digital maps in abolitionist grassroots organizing (<a href="https://dl.acm.org/doi/abs/10.1145/3610214">CSCW, 2023</a>)</li> -->
+      </ul>
+      <p class="connects">Pairs with<b> geohealth</b> to tell more nuanced stories of climate risk and resilience. Our critiques become practice <b>through participatory GIS</b>.</p>
+    </section>
+
+    <section class="theme" id="participatory-gis" role="tabpanel" aria-labelledby="tab-pgis">
+      <h3>Participatory GIS</h3>
+      <p>We design geospatial tools with grassroots and frontline communities, so that our maps answer to community priorities and can be used in advocacy and planning.</p>
+      <ul>
+        <li>Inclusive design of Earth observation decision support systems (<a href="https://doi.org/10.3389/fclim.2021.717418"><i>Frontiers in Climate</i>, 2021</a>)</li>
+        <li>Flexibility, Responsibility, and Reciprocity: Lessons from the Toxic Prisons Mapping Project, <em>in review</em> </li>
         <li>The Toxic Prisons Mapping Project is an interactive GIS tool supporting environmental and climate hazard monitoring for 6500 carceral facilities </li>
       </ul>
+      <p class="connects">Evidence generated in the <b>geohealth</b> thrust become public and useable. Community partners we engage with inform <b>critical data studies</b> theory in GIS and EJ.</p>
       <a class="project" href="https://toxicprisons.com/">
         <img src="assets/img/toxic-prisons.jpg" alt="Screenshot of the Toxic Prisons mapping project website" width="1200" height="673" loading="lazy">
         <span>Visit the Toxic Prisons mapping project &rarr;</span>
       </a>
-    </section>
-
-    <section class="theme" id="critical-geography" role="tabpanel" aria-labelledby="tab-critical">
-      <h3>Critical Geography</h3>
-      <p>We study remote sensing and mapping as subjective practices in need of critique. We ask how geospatial data can support grassroots and frontline communities, what it leaves out, and how to better design tools that answer to community priorities.</p>
-      <ul>
-        <li>Flexibility, Responsibility, and Reciprocity: Lessons from the Toxic Prisons Mapping Project, <em>in review</em> </li>
-        <li>Six steps to more ethical remote sensing (<a href="https://www.sciencedirect.com/science/article/pii/S2950138523000037"><i>GEC Advances</i>, 2024</a>)</li>
-        <li>Perspectives from anti-prison activists on the uses of geospatial data (<a href="https://www.liebertpub.com/doi/full/10.1089/env.2023.0019"><i>Environmental Justice</i>, 2023</a>)</li>
-        <!-- <li>The role of digital maps in abolitionist grassroots organizing (<a href="https://dl.acm.org/doi/abs/10.1145/3610214">CSCW, 2023</a>)</li> -->
-        <li>Inclusive design of Earth observation decision support systems (<a href="https://doi.org/10.3389/fclim.2021.717418"><i>Frontiers in Climate</i>, 2021</a>)</li>
-      </ul>
     </section>
     <script src="assets/js/research.js"></script>
     <p class="footer">&copy; 2026 Ufuoma Ovienmhada</p>
